@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e247-code-policies-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e247-code-policies-2026-11-25/",
+   "decision_id": "fd_22cd5055c5f14c27ac6d390a",
+   "ip_flagged": 0,
+   "merkle_root": "7ccc3b4b7e0cdffdb16a8bbc19ce0c63497075b2513e15f76171436a549db197",
+   "seal_label": "OMEGA-000000189",
+   "seal_number": 189,
+   "sealed_at": "2026-11-25T03:05:02Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e247_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e247.verify.v1\", \"checks\": 32, \"passed\": 32, \"failed\": [], \"verdict\": \"NOT_SUPPORTED\"}"
+  }
+ }
+}
